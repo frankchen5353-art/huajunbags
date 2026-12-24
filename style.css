@@ -378,3 +378,33 @@ h3 {
 @media(max-width:600px){.category-feature{grid-template-columns:1fr;padding:12px;gap:8px}.category-feature-images{height:230px;gap:6px}.category-feature-copy{padding:10px 8px}.category-feature-copy h3{font-size:25px}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category-tile{padding:12px}.category-tile-visual{height:110px}.category-tile h3{font-size:16px}.category-tile p{font-size:13px}.category-links,.model-grid{grid-template-columns:1fr}.catalog-sidebar nav{grid-template-columns:1fr 1fr}.catalog-section-heading h2{font-size:24px}.category-inquiry{align-items:flex-start;flex-direction:column}.model-photo{height:270px}.detail-media img{height:360px}.detail-grid{gap:19px}.detail-grid .btn{width:100%;text-align:center}.catalog-section,#products{scroll-margin-top:150px}}
 
 @media(min-width:961px){.category-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,auto)}.category-tile:nth-child(1){grid-column:1;grid-row:1}.category-tile:nth-child(2){grid-column:2;grid-row:1}.category-tile:nth-child(3){grid-column:1;grid-row:2}.category-tile:nth-child(4){grid-column:2;grid-row:2}.category-tile:last-child{grid-column:3;grid-row:1/span 2;display:flex;flex-direction:column}.category-tile:last-child .category-tile-visual{flex:1;height:auto;min-height:315px}.category-tile:last-child .category-tile-visual img{height:100%;max-height:410px;object-fit:contain}}
+
+/* Improveal brand identity — logo supplied by Huajun */
+:root{--brand-red:#a91720;--brand-red-hover:#89131a;--brand-ink:#121c2a;--brand-muted:#677284}
+.brand-lockup{display:flex;align-items:center;gap:11px;min-width:0;flex:none}
+.brand-logo{display:block;width:154px;height:73px;object-fit:contain;flex:none}
+.brand-wordmark{display:flex;flex-direction:column;justify-content:center;border-left:1px solid #dfe3e8;padding-left:12px;line-height:1.15}
+.brand-wordmark strong{font-size:15px;letter-spacing:.08em;color:#111827;white-space:nowrap}
+.brand-wordmark small{margin-top:7px;font-size:10px;letter-spacing:.1em;color:#6b7280;white-space:nowrap}
+.site-header .nav{padding:8px 0;gap:24px}.site-header nav{align-items:center;gap:22px}.site-header nav a{font-weight:600;white-space:nowrap}
+.site-header nav a:hover{color:var(--brand-red)}.site-header .nav-cta{background:var(--brand-red);padding:11px 16px;color:white;border-radius:8px}.site-header .nav-cta:hover{color:white;background:var(--brand-red-hover)}
+.brand-hero{background:linear-gradient(115deg,#121c2a 0%,#1d2938 65%,#293747 100%);color:white;padding:72px 0 68px;overflow:hidden}
+.brand-hero .hero-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:38px}
+.brand-hero .hero-text{min-width:0}.brand-hero .hero-eyebrow{display:flex;align-items:center;gap:9px;color:#d2dae3;letter-spacing:.12em;font-size:11px;margin-top:0;line-height:1.5}
+.hero-rule{width:30px;height:3px;background:#df555c;flex:none}
+.brand-hero h1{color:white;font-size:clamp(38px,4.35vw,59px);font-weight:750;line-height:1.06;letter-spacing:-.035em;margin:22px 0 20px}
+.brand-hero h1 span{color:#cbd9e6}
+.brand-hero .hero-lead{color:#e0e6ed;max-width:520px;font-size:17px;line-height:1.75}
+.brand-hero .hero-actions{gap:12px;margin-top:28px}
+.hero-primary{background:var(--brand-red);color:white;border-radius:8px;display:inline-flex;gap:15px;align-items:center}.hero-primary:hover{background:var(--brand-red-hover)}
+.hero-secondary{color:white;border:1px solid #c2ccd7;border-radius:8px}.hero-secondary:hover{background:rgba(255,255,255,.12)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;color:#d1dbe5;font-size:12px}.hero-tags span{border:1px solid #526071;padding:5px 10px;border-radius:4px}
+.brand-hero-card{padding:0;overflow:hidden;border:1px solid #667485;background:#162130;border-radius:16px;box-shadow:0 18px 55px rgba(0,0,0,.16)}
+.brand-hero-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#e5e7eb}
+.hero-card-caption{padding:13px 16px;display:flex;justify-content:space-between;gap:12px;font-size:11px;color:#e1e7ee;text-transform:uppercase;letter-spacing:.07em}
+.category-link{border-color:var(--brand-red);color:var(--brand-red)}.category-feature:hover,.category-tile:hover,.model-card:hover,.category-links a:hover{border-color:var(--brand-red)}
+#products .btn-dark,.catalog-sidebar .btn-dark,.product-detail .btn-dark{background:var(--brand-red);border-radius:8px}.catalog-banner .section-label,.category-feature .section-label{color:var(--brand-red)}
+.footer-brand{display:flex;align-items:center;gap:14px}.footer-brand img{width:112px;height:53px;object-fit:contain}.footer-brand span{display:flex;flex-direction:column;line-height:1.45}.footer-brand strong{color:#111827;letter-spacing:.07em}.footer-brand small{color:#4b5563;font-size:12px}
+@media(max-width:1100px){.brand-wordmark{display:none}.site-header nav{gap:16px}}
+@media(max-width:960px){.brand-hero{padding:45px 0}.brand-hero .hero-grid{grid-template-columns:1fr;gap:28px}.brand-hero h1{font-size:clamp(38px,7vw,56px)}.brand-hero .hero-lead{max-width:700px}.brand-hero-card{max-width:740px}}
+@media(max-width:720px){.site-header .nav{align-items:flex-start;gap:4px;padding-bottom:12px}.brand-logo{width:125px;height:59px}.brand-lockup{gap:9px}.brand-wordmark{display:flex}.brand-wordmark strong{font-size:13px}.site-header nav{width:100%;gap:10px;justify-content:flex-start}.site-header nav a{font-size:12px}.site-header .nav-cta{padding:8px 12px}.brand-hero{padding:30px 0 38px}.brand-hero .hero-eyebrow{font-size:10px}.brand-hero h1{font-size:clamp(34px,8vw,44px)}.brand-hero .hero-lead{font-size:16px}.hero-card-caption{font-size:10px;letter-spacing:.02em}.hero-tags{gap:6px}.footer-brand{gap:8px}}
